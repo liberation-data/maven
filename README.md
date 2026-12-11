@@ -1,39 +1,25 @@
 # Drivine Maven repository
 
-A public Maven repository for the Drivine JVM artifacts, served at
+A supplementary fallback mirror for Drivine's JVM artifacts, served at
 **https://maven.liberation-data.com**.
 
-Maven Central is the canonical home for Drivine's releases. This repository is a
-supplementary mirror: it carries each release as soon as it is cut, so a new
-version is available here immediately while Maven Central catches up. The
-artifacts are the same signed bytes that go to Central — this repository never
-holds a different build under a version that also exists on Central.
+## Get Drivine from Maven Central
 
-No credentials are needed to read from it.
+Drivine's releases are published to **Maven Central**, under the `org.drivine`
+group — that is the canonical source, and the one to depend on. See
+[drivine.org](https://drivine.org) for each library's coordinates and install
+steps. You do not need to add this repository.
 
-## Use it
+## What this repository is
 
-Add it alongside Maven Central, scoped to the `org.drivine` group so it is only
-consulted for Drivine artifacts.
+This is a supplementary mirror that Drivine's own continuous integration relies
+on. It carries each release's JVM artifacts — the same signed bytes that go to
+Maven Central — as soon as a release is cut, so Drivine's builds keep resolving
+while Central finishes indexing a new version or is rate-limiting.
 
-Gradle (Kotlin DSL):
-
-    repositories {
-        mavenCentral()
-        maven {
-            url = uri("https://maven.liberation-data.com")
-            content { includeGroup("org.drivine") }
-        }
-    }
-
-Maven (`pom.xml`):
-
-    <repositories>
-      <repository>
-        <id>drivine</id>
-        <url>https://maven.liberation-data.com</url>
-      </repository>
-    </repositories>
+It only ever serves the `org.drivine` group, and it never holds a different
+build under a version that also exists on Central. No credentials are needed to
+read from it.
 
 ## Publishing
 
