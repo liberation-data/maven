@@ -18,9 +18,9 @@
   h2 { font-size:1.15rem; margin:2.5rem 0 .75rem }
   p { color:var(--fg) }
   .muted { color:var(--muted) }
+  code { background:var(--code); border:1px solid var(--border); border-radius:5px; padding:.1rem .35rem; font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace }
   a { color:var(--accent); text-decoration:none }
   a:hover { text-decoration:underline }
-  pre { background:var(--code); border:1px solid var(--border); border-radius:10px; padding:1rem 1.1rem; overflow-x:auto; font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--fg) }
   .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.1rem 1.3rem; margin:1.5rem 0 }
   footer { margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); color:var(--muted); font-size:.9rem }
 </style>
@@ -28,25 +28,18 @@
 <body>
 <main>
   <h1>Drivine Maven Repository</h1>
-  <p class="sub">A public Maven repository for the Drivine JVM artifacts.</p>
+  <p class="sub">An internal fallback mirror. Drivine&rsquo;s releases live on Maven Central.</p>
 
   <div class="card">
-    <p style="margin:0" class="muted">This is a supplementary development and pre-release channel. General-availability releases are published to Maven Central; this repository carries releases as they are cut &mdash; available immediately, no credentials required to read.</p>
+    <p style="margin:0 0 .6rem"><strong>Get Drivine from Maven Central.</strong></p>
+    <p style="margin:0" class="muted">Drivine&rsquo;s libraries are published to <a href="https://central.sonatype.com/namespace/org.drivine">Maven Central, under the <code>org.drivine</code> group</a> &mdash; that is the canonical source, and the one to depend on. You don&rsquo;t need to add this repository.</p>
   </div>
 
-  <h2>Gradle</h2>
-  <pre>repositories {
-    mavenCentral()
-    maven { url = uri("https://maven.liberation-data.com") }
-}</pre>
+  <h2>What this is</h2>
+  <p class="muted">This is a supplementary mirror that Drivine&rsquo;s own continuous integration relies on. It carries each release&rsquo;s JVM artifacts &mdash; the same signed bytes as Maven Central&rsquo;s &mdash; the moment a release is cut, so Drivine&rsquo;s builds keep resolving while Central finishes indexing a new version or is rate-limiting. It only ever serves the <code>org.drivine</code> group, and it never holds a different build under a version that also exists on Central.</p>
 
-  <h2>Maven</h2>
-  <pre>&lt;repositories&gt;
-  &lt;repository&gt;
-    &lt;id&gt;drivine&lt;/id&gt;
-    &lt;url&gt;https://maven.liberation-data.com&lt;/url&gt;
-  &lt;/repository&gt;
-&lt;/repositories&gt;</pre>
+  <h2>Depending on Drivine</h2>
+  <p class="muted">Add Maven Central the usual way and declare the <code>org.drivine</code> artifacts you need; see <a href="https://drivine.org">drivine.org</a> for each library&rsquo;s coordinates and install steps. There&rsquo;s no need to add this repository as a source of your own.</p>
 
   <footer>
     All Drivine libraries are licensed under Apache-2.0.
