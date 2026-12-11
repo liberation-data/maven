@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drivine Maven Repository</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1a1a2e; --muted:#5a5a72; --accent:#6c4cf0; --card:#f6f5fb; --border:#e4e2f0; --code:#f0eefb }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141420; --fg:#eceaf6; --muted:#a6a3c0; --accent:#9d86ff; --card:#1d1d2e; --border:#2b2b40; --code:#20203400 }
+    :root { --code:#202034 }
+  }
+  * { box-sizing: border-box }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:clamp(2rem,6vw,4.5rem) 1.25rem 4rem }
+  h1 { font-size:clamp(1.8rem,5vw,2.6rem); margin:0 0 .25rem; letter-spacing:-.02em }
+  .sub { color:var(--muted); margin:0 0 2.5rem; font-size:1.05rem }
+  h2 { font-size:1.15rem; margin:2.5rem 0 .75rem }
+  p { color:var(--fg) }
+  .muted { color:var(--muted) }
+  a { color:var(--accent); text-decoration:none }
+  a:hover { text-decoration:underline }
+  pre { background:var(--code); border:1px solid var(--border); border-radius:10px; padding:1rem 1.1rem; overflow-x:auto; font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--fg) }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.1rem 1.3rem; margin:1.5rem 0 }
+  footer { margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); color:var(--muted); font-size:.9rem }
+</style>
+</head>
+<body>
+<main>
+  <h1>Drivine Maven Repository</h1>
+  <p class="sub">A public Maven repository for the Drivine JVM artifacts.</p>
+
+  <div class="card">
+    <p style="margin:0" class="muted">This is a supplementary development and pre-release channel. General-availability releases are published to Maven Central; this repository carries releases as they are cut &mdash; available immediately, no credentials required to read.</p>
+  </div>
+
+  <h2>Gradle</h2>
+  <pre>repositories {
+    mavenCentral()
+    maven { url = uri("https://maven.liberation-data.com") }
+}</pre>
+
+  <h2>Maven</h2>
+  <pre>&lt;repositories&gt;
+  &lt;repository&gt;
+    &lt;id&gt;drivine&lt;/id&gt;
+    &lt;url&gt;https://maven.liberation-data.com&lt;/url&gt;
+  &lt;/repository&gt;
+&lt;/repositories&gt;</pre>
+
+  <footer>
+    All Drivine libraries are licensed under Apache-2.0.
+    <br>Learn more at <a href="https://drivine.org">drivine.org</a>.
+  </footer>
+</main>
+</body>
+</html>
