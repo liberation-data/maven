@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.drivine",
+    "module": "drivine4j-codegen-model",
+    "version": "11.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-codegen-model-11.0.0.jar",
+          "url": "drivine4j-codegen-model-11.0.0.jar",
+          "size": 16992,
+          "sha512": "09840873f217f3efadf3dd3c684371fcfee9cb00a179c91404a4bf876ba7a656b5b730fd79098bb2c347a2e4e2bb0f39bb19ac6c1d93974c4d47aa30e64303c9",
+          "sha256": "0a0a9d5f0333ea9adc53718616679067c89384ad47b16eb1e6d823df29701075",
+          "sha1": "728e402c42080820d124ba62f1c535c8cd5c0d9c",
+          "md5": "02491a8795079b7649c495deba39d2e3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-codegen-model-11.0.0.jar",
+          "url": "drivine4j-codegen-model-11.0.0.jar",
+          "size": 16992,
+          "sha512": "09840873f217f3efadf3dd3c684371fcfee9cb00a179c91404a4bf876ba7a656b5b730fd79098bb2c347a2e4e2bb0f39bb19ac6c1d93974c4d47aa30e64303c9",
+          "sha256": "0a0a9d5f0333ea9adc53718616679067c89384ad47b16eb1e6d823df29701075",
+          "sha1": "728e402c42080820d124ba62f1c535c8cd5c0d9c",
+          "md5": "02491a8795079b7649c495deba39d2e3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drivine4j-codegen-model-11.0.0-sources.jar",
+          "url": "drivine4j-codegen-model-11.0.0-sources.jar",
+          "size": 5286,
+          "sha512": "2d346cc527549b3dd0a89c188f64fae266a0743a8b4186fe0513154abb84c290403e31db80c5cc0a1f7b71c163adf61416b882ae7d9454b854d109e9f189d909",
+          "sha256": "506b8267d11b7bf8064ef4ede1d01fbd88f9bf0cbf76e06b10b92d3cfe0d1b77",
+          "sha1": "8093d9e706f70f3af18bf2a3ebeda1c179f433e8",
+          "md5": "2c5faab892c0661c895a1f19df16cb7f"
+        }
+      ]
+    }
+  ]
+}
