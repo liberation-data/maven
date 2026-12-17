@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../drivine-cypher-compiler/0.64.0/drivine-cypher-compiler-0.64.0.module",
+    "group": "org.drivine",
+    "module": "drivine-cypher-compiler",
+    "version": "0.64.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "com.ionspin.kotlin",
+          "module": "bignum",
+          "version": {
+            "requires": "0.3.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine-cypher-compiler-jvm-0.64.0.jar",
+          "url": "drivine-cypher-compiler-jvm-0.64.0.jar",
+          "size": 3230536,
+          "sha512": "0098ad1f8403f2dc518e58e527c83706ae546dafc443a6e38cb441a9601ffefcf0a6017e20746bee02341c07d551e9cc4bbc83386bc278b1acf94d8e767f452d",
+          "sha256": "368d3cded63c14363aaa493d6da4505a1157268e986b5f147e7deac8640716d6",
+          "sha1": "435fb9b1b598d77c1a2aa07d89e4f8426b3171e8",
+          "md5": "24919163f00032c138928444fbc5b183"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "com.ionspin.kotlin",
+          "module": "bignum",
+          "version": {
+            "requires": "0.3.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "com.strumenta",
+          "module": "antlr-kotlin-runtime",
+          "version": {
+            "requires": "1.0.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine-cypher-compiler-jvm-0.64.0.jar",
+          "url": "drivine-cypher-compiler-jvm-0.64.0.jar",
+          "size": 3230536,
+          "sha512": "0098ad1f8403f2dc518e58e527c83706ae546dafc443a6e38cb441a9601ffefcf0a6017e20746bee02341c07d551e9cc4bbc83386bc278b1acf94d8e767f452d",
+          "sha256": "368d3cded63c14363aaa493d6da4505a1157268e986b5f147e7deac8640716d6",
+          "sha1": "435fb9b1b598d77c1a2aa07d89e4f8426b3171e8",
+          "md5": "24919163f00032c138928444fbc5b183"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "drivine-cypher-compiler-jvm-0.64.0-sources.jar",
+          "url": "drivine-cypher-compiler-jvm-0.64.0-sources.jar",
+          "size": 1252721,
+          "sha512": "2258b8b74f27dfaff8a7ace3076ef2587882885f7a3a497a31d23db7cb08209c1fdc5fe87a406efd1a6985cf8009b47f022ca9fdf2f61af1565b745f6bf6d11e",
+          "sha256": "9e0ec31c89b764d50169336ad11312035e40667ef29ca6241a12d33779422046",
+          "sha1": "146d0bfc2b66c8812e70f8906e314a1393038d39",
+          "md5": "0adad9cced448af6fdcf5bf438041c97"
+        }
+      ]
+    }
+  ]
+}
