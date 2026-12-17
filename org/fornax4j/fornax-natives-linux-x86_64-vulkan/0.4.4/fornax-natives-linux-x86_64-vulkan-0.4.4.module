@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-natives-linux-x86_64-vulkan",
+    "version": "0.4.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-linux-x86_64-vulkan-0.4.4.jar",
+          "url": "fornax-natives-linux-x86_64-vulkan-0.4.4.jar",
+          "size": 28505086,
+          "sha512": "70c171119334efa8601029dc931984dd321db8aae9e3f7ac0f2ffd51fda566279430f822e8f6bfc21cc0eb192ffd3f59719d3442d6d8e91333ae0d80def81892",
+          "sha256": "93dddc9a04b84ccf86317c4c50331669984d2d4ca323446495572c2c975c73c1",
+          "sha1": "07b6707ddd9123dfb3ca4a880297e3576aba535e",
+          "md5": "f5f559b53db81bd1581f057810fa0cbb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-linux-x86_64-vulkan-0.4.4.jar",
+          "url": "fornax-natives-linux-x86_64-vulkan-0.4.4.jar",
+          "size": 28505086,
+          "sha512": "70c171119334efa8601029dc931984dd321db8aae9e3f7ac0f2ffd51fda566279430f822e8f6bfc21cc0eb192ffd3f59719d3442d6d8e91333ae0d80def81892",
+          "sha256": "93dddc9a04b84ccf86317c4c50331669984d2d4ca323446495572c2c975c73c1",
+          "sha1": "07b6707ddd9123dfb3ca4a880297e3576aba535e",
+          "md5": "f5f559b53db81bd1581f057810fa0cbb"
+        }
+      ]
+    }
+  ]
+}
