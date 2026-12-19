@@ -1,0 +1,105 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-sd",
+    "version": "0.4.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-sd-0.4.5.jar",
+          "url": "fornax-sd-0.4.5.jar",
+          "size": 117745,
+          "sha512": "bb41849664aaae8bffa6f48f5e394fbf04328b1c7d6ec52d8428aab99242feee042f3458659eb9346cc1aa9df5663962cfe3da132e5974667e7fefcf32acdf00",
+          "sha256": "6c9e561f11e2182a0e675e08a1296a391e0386bb588b2c161954d998b3e456b8",
+          "sha1": "91522a8328411e4b98675e90d879a404da49a4fc",
+          "md5": "447bf3cd809663d383ad75c8be44d382"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-llama",
+          "version": {
+            "requires": "0.4.5"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-sd-0.4.5.jar",
+          "url": "fornax-sd-0.4.5.jar",
+          "size": 117745,
+          "sha512": "bb41849664aaae8bffa6f48f5e394fbf04328b1c7d6ec52d8428aab99242feee042f3458659eb9346cc1aa9df5663962cfe3da132e5974667e7fefcf32acdf00",
+          "sha256": "6c9e561f11e2182a0e675e08a1296a391e0386bb588b2c161954d998b3e456b8",
+          "sha1": "91522a8328411e4b98675e90d879a404da49a4fc",
+          "md5": "447bf3cd809663d383ad75c8be44d382"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-sd-0.4.5-sources.jar",
+          "url": "fornax-sd-0.4.5-sources.jar",
+          "size": 66067,
+          "sha512": "572389e4582d2d9be29c0a0ea6c0261bd85b8f29729a58b0e772f3b8281e208597f9ec04a9dbd38e48993463cb40d3a6c09396d01f6d0955cccf90a779ecd21a",
+          "sha256": "d08d2a21efc3a77dc5aa943fa0557e3c544aaec3a248bae05ca772753b3955ba",
+          "sha1": "6d565496cd08b9d0f60610461c1fb8813299a26f",
+          "md5": "1e59cceef65fbe4a04f90ee0f1a19b25"
+        }
+      ]
+    }
+  ]
+}

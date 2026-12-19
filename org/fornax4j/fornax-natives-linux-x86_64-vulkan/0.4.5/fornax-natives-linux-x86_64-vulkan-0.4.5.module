@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-natives-linux-x86_64-vulkan",
+    "version": "0.4.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-linux-x86_64-vulkan-0.4.5.jar",
+          "url": "fornax-natives-linux-x86_64-vulkan-0.4.5.jar",
+          "size": 33527538,
+          "sha512": "ed8db2a221068b164f904beae950fb909d4b763d09883337e842859b5ff73cbacc77b4c10c1d0b0eb6ff432f391054571f88fea05ad9010bd3f5c7eb52344ec1",
+          "sha256": "a95e0f4bd0df112679cd4ceff3b5acdcbc2f57df17cd5fbf8d124554665d3e17",
+          "sha1": "506d03139f56b24aeddcbaa70778828800b8a024",
+          "md5": "59b2b064f1ee9d5d0ed4a387ab06c58d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-linux-x86_64-vulkan-0.4.5.jar",
+          "url": "fornax-natives-linux-x86_64-vulkan-0.4.5.jar",
+          "size": 33527538,
+          "sha512": "ed8db2a221068b164f904beae950fb909d4b763d09883337e842859b5ff73cbacc77b4c10c1d0b0eb6ff432f391054571f88fea05ad9010bd3f5c7eb52344ec1",
+          "sha256": "a95e0f4bd0df112679cd4ceff3b5acdcbc2f57df17cd5fbf8d124554665d3e17",
+          "sha1": "506d03139f56b24aeddcbaa70778828800b8a024",
+          "md5": "59b2b064f1ee9d5d0ed4a387ab06c58d"
+        }
+      ]
+    }
+  ]
+}

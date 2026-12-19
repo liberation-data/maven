@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-natives-macos-aarch64-metal",
+    "version": "0.4.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-macos-aarch64-metal-0.4.5.jar",
+          "url": "fornax-natives-macos-aarch64-metal-0.4.5.jar",
+          "size": 17218710,
+          "sha512": "e5304ae8967588e183b3e4505fc9c1b32181e0a495ea1da8ea4ef4d12e65a3258d20a0e3e219f3dbdd5c96b0d1e6cbbee4b7ff5f2621ee4eb5434c0177ef1cce",
+          "sha256": "66a3c6ab42bdf2617b33f84c05256a5ef4a8b6c41300c607ebc6fa3fbd0eea8b",
+          "sha1": "3f8296e7d56e9d0797506c1a7ae4794cb6fb09b5",
+          "md5": "a6d39a2e472c2add67d9edec7e00981b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-macos-aarch64-metal-0.4.5.jar",
+          "url": "fornax-natives-macos-aarch64-metal-0.4.5.jar",
+          "size": 17218710,
+          "sha512": "e5304ae8967588e183b3e4505fc9c1b32181e0a495ea1da8ea4ef4d12e65a3258d20a0e3e219f3dbdd5c96b0d1e6cbbee4b7ff5f2621ee4eb5434c0177ef1cce",
+          "sha256": "66a3c6ab42bdf2617b33f84c05256a5ef4a8b6c41300c607ebc6fa3fbd0eea8b",
+          "sha1": "3f8296e7d56e9d0797506c1a7ae4794cb6fb09b5",
+          "md5": "a6d39a2e472c2add67d9edec7e00981b"
+        }
+      ]
+    }
+  ]
+}
