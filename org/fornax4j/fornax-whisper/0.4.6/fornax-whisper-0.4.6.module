@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-whisper",
+    "version": "0.4.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-whisper-0.4.6.jar",
+          "url": "fornax-whisper-0.4.6.jar",
+          "size": 54091,
+          "sha512": "1e0a0e1be41c2323d09d9312a939f2036db89c1cf1e546080ba9ec30fd4472dd099571ddceb1bee0be3ca5a2477b3a5aacd4280b16fc57772e7e98709c1b97ae",
+          "sha256": "4032999c12f9dc66865954c66741208d6631bcd265121686a7eda2fd89878537",
+          "sha1": "f022d0711fafabc73d26f6ff1b4e3fca8518576c",
+          "md5": "db8ffb5e522895f547f9338bc3f1cef3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-whisper-0.4.6.jar",
+          "url": "fornax-whisper-0.4.6.jar",
+          "size": 54091,
+          "sha512": "1e0a0e1be41c2323d09d9312a939f2036db89c1cf1e546080ba9ec30fd4472dd099571ddceb1bee0be3ca5a2477b3a5aacd4280b16fc57772e7e98709c1b97ae",
+          "sha256": "4032999c12f9dc66865954c66741208d6631bcd265121686a7eda2fd89878537",
+          "sha1": "f022d0711fafabc73d26f6ff1b4e3fca8518576c",
+          "md5": "db8ffb5e522895f547f9338bc3f1cef3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-whisper-0.4.6-sources.jar",
+          "url": "fornax-whisper-0.4.6-sources.jar",
+          "size": 30112,
+          "sha512": "04e1db84c84b846bf81a5fe29fac7ee8a4f1854c87e228c04a812c4c6def5d1215413a8cff7d0d81fe7da522c055026f2a572b43858d1d6345eb2b65a27bbfed",
+          "sha256": "3ffc7f984114bd0088686961bf48170e33c809afdf7f0930081384b635cf23b8",
+          "sha1": "06ec1cf20b5bd014746ecffdc317fe4601398ec1",
+          "md5": "b21b3a133e4ce7039c7b5d3994fe62bf"
+        }
+      ]
+    }
+  ]
+}

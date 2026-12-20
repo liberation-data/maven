@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-natives-macos-aarch64-metal",
+    "version": "0.4.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-macos-aarch64-metal-0.4.6.jar",
+          "url": "fornax-natives-macos-aarch64-metal-0.4.6.jar",
+          "size": 17226050,
+          "sha512": "f4b80bddb16d2aee06f8041d3f213db69def565e772b0dbcc1f387bcb86ab2992ed487c6489bc20e8adc37442a8b6b47235b984b6471f1866f039f5731dd0250",
+          "sha256": "1ab81f174389863a37f56924747b296b624a743dd103c7fd2af3b6c7f75c92ca",
+          "sha1": "2dad39c997dc682129b1b08888c333646e72c465",
+          "md5": "615c70d8567c3c440562658bc53ab089"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-macos-aarch64-metal-0.4.6.jar",
+          "url": "fornax-natives-macos-aarch64-metal-0.4.6.jar",
+          "size": 17226050,
+          "sha512": "f4b80bddb16d2aee06f8041d3f213db69def565e772b0dbcc1f387bcb86ab2992ed487c6489bc20e8adc37442a8b6b47235b984b6471f1866f039f5731dd0250",
+          "sha256": "1ab81f174389863a37f56924747b296b624a743dd103c7fd2af3b6c7f75c92ca",
+          "sha1": "2dad39c997dc682129b1b08888c333646e72c465",
+          "md5": "615c70d8567c3c440562658bc53ab089"
+        }
+      ]
+    }
+  ]
+}
