@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-natives-linux-x86_64-vulkan",
+    "version": "0.4.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-linux-x86_64-vulkan-0.4.7.jar",
+          "url": "fornax-natives-linux-x86_64-vulkan-0.4.7.jar",
+          "size": 33455602,
+          "sha512": "7b516870700dc32a4cac66367372119fc16130150a1df8c06b6b722e6c7bc91e7b034906b8ec7a35db949ac0ae45f4dd0a78a208c36dc338a3ca4319faada66d",
+          "sha256": "ad63df0da91f7397aad66cab9cb5490465c393c22122efe18b992feff30ce3fd",
+          "sha1": "2d14427197fc9014e1c47007aaa47b257ca6f695",
+          "md5": "fc98109bdcc4da3b2be166bdfc80955a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-linux-x86_64-vulkan-0.4.7.jar",
+          "url": "fornax-natives-linux-x86_64-vulkan-0.4.7.jar",
+          "size": 33455602,
+          "sha512": "7b516870700dc32a4cac66367372119fc16130150a1df8c06b6b722e6c7bc91e7b034906b8ec7a35db949ac0ae45f4dd0a78a208c36dc338a3ca4319faada66d",
+          "sha256": "ad63df0da91f7397aad66cab9cb5490465c393c22122efe18b992feff30ce3fd",
+          "sha1": "2d14427197fc9014e1c47007aaa47b257ca6f695",
+          "md5": "fc98109bdcc4da3b2be166bdfc80955a"
+        }
+      ]
+    }
+  ]
+}
