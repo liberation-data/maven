@@ -1,0 +1,183 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.drivine",
+    "module": "drivine4j-spring-boot-starter",
+    "version": "12.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.drivine",
+          "module": "drivine4j",
+          "version": {
+            "requires": "12.1.0"
+          }
+        },
+        {
+          "group": "org.drivine",
+          "module": "drivine4j-spring",
+          "version": {
+            "requires": "12.1.0"
+          }
+        },
+        {
+          "group": "org.drivine",
+          "module": "drivine4j-codegen",
+          "version": {
+            "requires": "12.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-spring-boot-starter-12.1.0.jar",
+          "url": "drivine4j-spring-boot-starter-12.1.0.jar",
+          "size": 50509,
+          "sha512": "6d0bb864499673ad64e4f294cd179407e0e007e5e7b6319130fdf07a626088a8e03cd1f24d669ce2e8cdd0792dcab1bc3b60d48827a9038adac621c39ad5b673",
+          "sha256": "0d5f408057fc204ba002063058e2b7b86e7ee41cb9bb1398f4ac95ac1b1c2c28",
+          "sha1": "981742c0310e7c7bf62e4d3734a5fc8af0f4b119",
+          "md5": "cca8e098a5fb7f3317943615043f8815"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-dependencies",
+          "version": {
+            "requires": "3.5.7"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure"
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context"
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx"
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter"
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-aop"
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind"
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api"
+        },
+        {
+          "group": "org.drivine",
+          "module": "drivine4j",
+          "version": {
+            "requires": "12.1.0"
+          }
+        },
+        {
+          "group": "org.drivine",
+          "module": "drivine4j-spring",
+          "version": {
+            "requires": "12.1.0"
+          }
+        },
+        {
+          "group": "org.drivine",
+          "module": "drivine4j-codegen",
+          "version": {
+            "requires": "12.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-spring-boot-starter-12.1.0.jar",
+          "url": "drivine4j-spring-boot-starter-12.1.0.jar",
+          "size": 50509,
+          "sha512": "6d0bb864499673ad64e4f294cd179407e0e007e5e7b6319130fdf07a626088a8e03cd1f24d669ce2e8cdd0792dcab1bc3b60d48827a9038adac621c39ad5b673",
+          "sha256": "0d5f408057fc204ba002063058e2b7b86e7ee41cb9bb1398f4ac95ac1b1c2c28",
+          "sha1": "981742c0310e7c7bf62e4d3734a5fc8af0f4b119",
+          "md5": "cca8e098a5fb7f3317943615043f8815"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drivine4j-spring-boot-starter-12.1.0-sources.jar",
+          "url": "drivine4j-spring-boot-starter-12.1.0-sources.jar",
+          "size": 19295,
+          "sha512": "f1edbd6cbe321edaab2e628edb32e21844c95b9215ed623bc633487ac8a1b607da97b459ee8207b5710b700f3af5522428cf18bbb92c723d0f15fb73a8aeed4d",
+          "sha256": "5764f833536eb42db0aa6c9ca23ae6f719c2de7d8d91477330c20ad9c8d013e3",
+          "sha1": "bf2055bebf63fe49c0e0f1c8d244896cd5f9677c",
+          "md5": "92a4c5e4df9cc079e8cc49adb815131a"
+        }
+      ]
+    }
+  ]
+}

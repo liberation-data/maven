@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.drivine",
+    "module": "drivine4j-cli",
+    "version": "12.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-cli-12.1.0.jar",
+          "url": "drivine4j-cli-12.1.0.jar",
+          "size": 285367,
+          "sha512": "fe6fa06a6dfe23cc796b1e691c04df56f01ac985a8845a948c7fbaf23e1cb51576e193302a3bb6a46e2dd260a6d661f1e0944276f91503bd6745815152f1251c",
+          "sha256": "7fb99606fb9d5adcb6317e4dd4e566efd7d3fa48a5acc031cfa0063895a98981",
+          "sha1": "0d3d4add09496f2d262ce624a8bdee33e6476fa2",
+          "md5": "22882dced4e58f62cf7d190ce43fa5a0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.drivine",
+          "module": "drivine4j",
+          "version": {
+            "requires": "12.1.0"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.19.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "com.fasterxml.jackson.dataformat",
+          "module": "jackson-dataformat-yaml"
+        },
+        {
+          "group": "org.jline",
+          "module": "jline-reader",
+          "version": {
+            "requires": "3.30.17"
+          }
+        },
+        {
+          "group": "org.xerial",
+          "module": "sqlite-jdbc",
+          "version": {
+            "requires": "3.53.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.postgresql",
+          "module": "postgresql",
+          "version": {
+            "requires": "42.7.8"
+          }
+        },
+        {
+          "group": "com.oracle.database.jdbc",
+          "module": "ojdbc11",
+          "version": {
+            "requires": "23.7.0.25.01"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-cli-12.1.0.jar",
+          "url": "drivine4j-cli-12.1.0.jar",
+          "size": 285367,
+          "sha512": "fe6fa06a6dfe23cc796b1e691c04df56f01ac985a8845a948c7fbaf23e1cb51576e193302a3bb6a46e2dd260a6d661f1e0944276f91503bd6745815152f1251c",
+          "sha256": "7fb99606fb9d5adcb6317e4dd4e566efd7d3fa48a5acc031cfa0063895a98981",
+          "sha1": "0d3d4add09496f2d262ce624a8bdee33e6476fa2",
+          "md5": "22882dced4e58f62cf7d190ce43fa5a0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drivine4j-cli-12.1.0-sources.jar",
+          "url": "drivine4j-cli-12.1.0-sources.jar",
+          "size": 73629,
+          "sha512": "7f519edd76e44e690e3fd4a19598d693c21d7de7c5f9bb78d90c6a40c72511a1c89f74fbca660ccf9a7af7a611ef1d28bcbacb64e2f0e5a40c751b80329516c8",
+          "sha256": "2df11d6cac4d7685c9d55f5dec07ac0a52548f2b4bde02540881a1440562b2dc",
+          "sha1": "e7aa99230f6e8c7e3f0343ce5ee002cf18d26b4d",
+          "md5": "52630e6862535ca5e3ef42955b296797"
+        }
+      ]
+    }
+  ]
+}

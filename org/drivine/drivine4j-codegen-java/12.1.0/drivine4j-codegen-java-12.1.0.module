@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.drivine",
+    "module": "drivine4j-codegen-java",
+    "version": "12.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "drivine4j-codegen-java-12.1.0.jar",
+          "url": "drivine4j-codegen-java-12.1.0.jar",
+          "size": 36819,
+          "sha512": "bdfdc44a665407a14274ebdfd0b229497b4f76ee8de9b57652bb09b0c171dfa5af50870a5463f8d7d10afe5e2c50874f35455be2ea4cdb7b2a16a9fccc246c70",
+          "sha256": "e1452e79c7ee06e14492361bea963282cda3e9f14390e3530016b8cde336d740",
+          "sha1": "cfa81dac19d93c53e18acc6081c72994edfc3a21",
+          "md5": "1d571fd92d974f7bcaada11300291e15"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup",
+          "module": "javapoet",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.drivine",
+          "module": "drivine4j-codegen-model",
+          "version": {
+            "requires": "12.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-codegen-java-12.1.0.jar",
+          "url": "drivine4j-codegen-java-12.1.0.jar",
+          "size": 36819,
+          "sha512": "bdfdc44a665407a14274ebdfd0b229497b4f76ee8de9b57652bb09b0c171dfa5af50870a5463f8d7d10afe5e2c50874f35455be2ea4cdb7b2a16a9fccc246c70",
+          "sha256": "e1452e79c7ee06e14492361bea963282cda3e9f14390e3530016b8cde336d740",
+          "sha1": "cfa81dac19d93c53e18acc6081c72994edfc3a21",
+          "md5": "1d571fd92d974f7bcaada11300291e15"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drivine4j-codegen-java-12.1.0-sources.jar",
+          "url": "drivine4j-codegen-java-12.1.0-sources.jar",
+          "size": 18664,
+          "sha512": "fa1791a2763f48b0c050dcc2cfa515e04aa3fd95840822328dddeeb4c6b65e9e44bb962be48959e08925f712f7ad347ae60815ce1752c889f86a00468735973b",
+          "sha256": "421d9de44010183d26ae3a8b7427a9d1a34d285ff97efbdffdbe07f6c781753c",
+          "sha1": "dcc2ca2c88a3381835c4a2975196858fbd293704",
+          "md5": "59707f6d041853ddc77fbc12c354b8d6"
+        }
+      ]
+    }
+  ]
+}
