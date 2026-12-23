@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-demucs",
+    "version": "0.4.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-demucs-0.4.7.jar",
+          "url": "fornax-demucs-0.4.7.jar",
+          "size": 20256,
+          "sha512": "29d30d39a0ea36044c7da35f74384cce3192b50144b7098b09aadfa3adaf41b0ab63f36fc8234354f182c374ffd8fc1b4e4a1da3764527a5dc7965aeed6804c1",
+          "sha256": "626f75817ef62d9cb312384cd670d082acdb1ec7e5b7de420de4c90c52d2b39f",
+          "sha1": "d58078e3e3661136fa1d82988f46c0ba3b5e307a",
+          "md5": "728bd243caa251d992d6e2010aa7c98e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-demucs-0.4.7.jar",
+          "url": "fornax-demucs-0.4.7.jar",
+          "size": 20256,
+          "sha512": "29d30d39a0ea36044c7da35f74384cce3192b50144b7098b09aadfa3adaf41b0ab63f36fc8234354f182c374ffd8fc1b4e4a1da3764527a5dc7965aeed6804c1",
+          "sha256": "626f75817ef62d9cb312384cd670d082acdb1ec7e5b7de420de4c90c52d2b39f",
+          "sha1": "d58078e3e3661136fa1d82988f46c0ba3b5e307a",
+          "md5": "728bd243caa251d992d6e2010aa7c98e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-demucs-0.4.7-sources.jar",
+          "url": "fornax-demucs-0.4.7-sources.jar",
+          "size": 14373,
+          "sha512": "aaee0222b525c9fceed6b33eac7d1f2820ed984c3be2d126d0c9cb62c2deecfdc3140dd9efface7c5cead34625b73e42ec363b91c4da628947d4dbdab2478a52",
+          "sha256": "43592860e3e5321fea828e3797c280810905c14fc3bd4f594ef4d7b3094a984e",
+          "sha1": "723f442524b1f3a8c49b5724ac90cae606c22f15",
+          "md5": "53733ba10394cbd3a8d9def7248c5cc3"
+        }
+      ]
+    }
+  ]
+}
