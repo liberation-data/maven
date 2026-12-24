@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-jitllm",
+    "version": "0.4.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.8"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-llama",
+          "version": {
+            "requires": "0.4.8"
+          }
+        },
+        {
+          "group": "io.github.beehive-lab",
+          "module": "jitllm",
+          "version": {
+            "requires": "3.2.0-jdk22plus"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-jitllm-0.4.8.jar",
+          "url": "fornax-jitllm-0.4.8.jar",
+          "size": 52515,
+          "sha512": "f8a5f0760b6dbd21c50bc33fd9a2c3683a2522b51033505a4a5abc4d13c724b243e0559a6a99c39414a304c269ca11ca48c338a9b9ebfa576c1f1a0026eaf180",
+          "sha256": "15dda22f0f558ff877a746e97c5633d827880282be0cafe0180533f83fc040ad",
+          "sha1": "646e24bc7645ff1e6e63f0669adc3001304fd1cb",
+          "md5": "053116f10c6b37bf3408e07036660fdf"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.8"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-llama",
+          "version": {
+            "requires": "0.4.8"
+          }
+        },
+        {
+          "group": "io.github.beehive-lab",
+          "module": "jitllm",
+          "version": {
+            "requires": "3.2.0-jdk22plus"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-jitllm-0.4.8.jar",
+          "url": "fornax-jitllm-0.4.8.jar",
+          "size": 52515,
+          "sha512": "f8a5f0760b6dbd21c50bc33fd9a2c3683a2522b51033505a4a5abc4d13c724b243e0559a6a99c39414a304c269ca11ca48c338a9b9ebfa576c1f1a0026eaf180",
+          "sha256": "15dda22f0f558ff877a746e97c5633d827880282be0cafe0180533f83fc040ad",
+          "sha1": "646e24bc7645ff1e6e63f0669adc3001304fd1cb",
+          "md5": "053116f10c6b37bf3408e07036660fdf"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-jitllm-0.4.8-sources.jar",
+          "url": "fornax-jitllm-0.4.8-sources.jar",
+          "size": 29517,
+          "sha512": "ea26bd320f026379846d9a9323cb265cece8533682650d846bf9f4e811b79114a0bfec4b7101715f6f01304fbe5d4e8302fb8babd5d526806fd09068cf30677f",
+          "sha256": "ea9a59c1708bb1954a49cd61a7674533e19579af0ffbbb5cb9943a76b8763f3c",
+          "sha1": "2c38ade3a8b7888194e27724e0cdb2434201d807",
+          "md5": "26c7fe8ecfd1d695ddd2370bd35d2e33"
+        }
+      ]
+    }
+  ]
+}
