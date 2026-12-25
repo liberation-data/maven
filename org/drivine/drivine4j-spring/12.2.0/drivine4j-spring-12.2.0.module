@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.drivine",
+    "module": "drivine4j-spring",
+    "version": "12.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.drivine",
+          "module": "drivine4j",
+          "version": {
+            "requires": "12.2.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-framework-bom",
+          "version": {
+            "requires": "6.2.12"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-spring-12.2.0.jar",
+          "url": "drivine4j-spring-12.2.0.jar",
+          "size": 6464,
+          "sha512": "ea0905cdda3de9735f02a89b4403a3606b367a4082338a11516bd5fe8f8a915fa16f57dff0ea1549ce35352ffb82a82f201d0a942343415ad0305d168a4d5f3a",
+          "sha256": "156b722530dcfdc75c6438dd120f4377c0e0868e396789f32f939f58a60e3713",
+          "sha1": "98200afe6ba0db07d1b452cc5bb5967dd811e26f",
+          "md5": "06a5c1e512b97a1672fcee112a46ba95"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.drivine",
+          "module": "drivine4j",
+          "version": {
+            "requires": "12.2.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-framework-bom",
+          "version": {
+            "requires": "6.2.12"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-spring-12.2.0.jar",
+          "url": "drivine4j-spring-12.2.0.jar",
+          "size": 6464,
+          "sha512": "ea0905cdda3de9735f02a89b4403a3606b367a4082338a11516bd5fe8f8a915fa16f57dff0ea1549ce35352ffb82a82f201d0a942343415ad0305d168a4d5f3a",
+          "sha256": "156b722530dcfdc75c6438dd120f4377c0e0868e396789f32f939f58a60e3713",
+          "sha1": "98200afe6ba0db07d1b452cc5bb5967dd811e26f",
+          "md5": "06a5c1e512b97a1672fcee112a46ba95"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drivine4j-spring-12.2.0-sources.jar",
+          "url": "drivine4j-spring-12.2.0-sources.jar",
+          "size": 3182,
+          "sha512": "1072dc505a4adb6ed302e389f1783b63cdd155b0d46230acb02bf55c35c8a6f3f1a988726ac78e1751f16f849ae9965fcf3984c39f7d20faf0470e8118e5a910",
+          "sha256": "0253e34f237e0f00f5b834227e959e1837d3bf3f41a83b90f44c0d8fb6639d6f",
+          "sha1": "ec214b744b2fdca439a74ab7f79f593d896c4718",
+          "md5": "2ac37ee6bbee7ae0f5f62c11fce0da6d"
+        }
+      ]
+    }
+  ]
+}

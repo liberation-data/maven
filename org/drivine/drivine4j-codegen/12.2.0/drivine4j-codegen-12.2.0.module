@@ -1,0 +1,143 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.drivine",
+    "module": "drivine4j-codegen",
+    "version": "12.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-codegen-12.2.0.jar",
+          "url": "drivine4j-codegen-12.2.0.jar",
+          "size": 96683,
+          "sha512": "0c83e0cf502e31213968ee601f92ba8d91aeaaf2fa4ec29b52ebb3a4d665fd6a946c9a6efe343dd5b82f1c7b3e2b7c31149d149f665b05411d62bb097a24379c",
+          "sha256": "ba8659ae9fe44998acddd828964798b3044b6b3029377207a29f6eed2b1c2c07",
+          "sha1": "20f8c89f30fa9f57f4fd62ba6f5a580c9ad06b6e",
+          "md5": "fcd2e761a2d87b0737e2d3307bbad5fc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.devtools.ksp",
+          "module": "symbol-processing-api",
+          "version": {
+            "requires": "2.2.20-2.0.4"
+          }
+        },
+        {
+          "group": "com.squareup",
+          "module": "kotlinpoet",
+          "version": {
+            "requires": "1.15.3"
+          }
+        },
+        {
+          "group": "com.squareup",
+          "module": "kotlinpoet-ksp",
+          "version": {
+            "requires": "1.15.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.drivine",
+          "module": "drivine4j-codegen-model",
+          "version": {
+            "requires": "12.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-codegen-12.2.0.jar",
+          "url": "drivine4j-codegen-12.2.0.jar",
+          "size": 96683,
+          "sha512": "0c83e0cf502e31213968ee601f92ba8d91aeaaf2fa4ec29b52ebb3a4d665fd6a946c9a6efe343dd5b82f1c7b3e2b7c31149d149f665b05411d62bb097a24379c",
+          "sha256": "ba8659ae9fe44998acddd828964798b3044b6b3029377207a29f6eed2b1c2c07",
+          "sha1": "20f8c89f30fa9f57f4fd62ba6f5a580c9ad06b6e",
+          "md5": "fcd2e761a2d87b0737e2d3307bbad5fc"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drivine4j-codegen-12.2.0-sources.jar",
+          "url": "drivine4j-codegen-12.2.0-sources.jar",
+          "size": 23358,
+          "sha512": "18e5e8cbcb5550c038db6afd8f212f2a219e25e23953e4dbcf52cf40c42cb857f746a310ed434ec4c0d775c9196d91522f9b9f73909c35db15a3fedf45643e3d",
+          "sha256": "7cdc661ea0fbb677d68dbde029718f4adaef393dc2b7507c31c6f76028d027c5",
+          "sha1": "debc3acf94372816c172e50c5d4282ef8a16feda",
+          "md5": "3fee59ce7f4b4190079decb4d630d620"
+        }
+      ]
+    }
+  ]
+}

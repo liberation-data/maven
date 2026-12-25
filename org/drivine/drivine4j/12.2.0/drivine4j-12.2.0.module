@@ -1,0 +1,194 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.drivine",
+    "module": "drivine4j",
+    "version": "12.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.drivine",
+          "module": "drivine-cypher-compiler-jvm",
+          "version": {
+            "requires": "0.70.0"
+          }
+        },
+        {
+          "group": "org.testcontainers",
+          "module": "neo4j",
+          "version": {
+            "requires": "1.21.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-12.2.0.jar",
+          "url": "drivine4j-12.2.0.jar",
+          "size": 2324287,
+          "sha512": "045a9062b78e5347e6dc0a621ddb3fb96df39733326c634660cb9dbc933f3be4780dc676625245e107848c3e55ca8edd50aee7bbd658f12847cdda1ec552b527",
+          "sha256": "8611ea8dbac1b85000090a19df3d1bdc9fa3170b7f9c17a978d5c2d51b0a4226",
+          "sha1": "196a0c424e5c524923d16fec3dafee9f33ec6574",
+          "md5": "bfa8a070177f23b9bdc7cc9c7fd4b0a2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.neo4j.driver",
+          "module": "neo4j-java-driver",
+          "version": {
+            "requires": "5.28.9"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.17"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.19.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin"
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind"
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310"
+        },
+        {
+          "group": "com.zaxxer",
+          "module": "HikariCP",
+          "version": {
+            "requires": "6.3.3"
+          }
+        },
+        {
+          "group": "com.falkordb",
+          "module": "jfalkordb",
+          "version": {
+            "requires": "0.13.0"
+          }
+        },
+        {
+          "group": "org.drivine",
+          "module": "drivine-cypher-compiler-jvm",
+          "version": {
+            "requires": "0.70.0"
+          }
+        },
+        {
+          "group": "org.testcontainers",
+          "module": "neo4j",
+          "version": {
+            "requires": "1.21.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine4j-12.2.0.jar",
+          "url": "drivine4j-12.2.0.jar",
+          "size": 2324287,
+          "sha512": "045a9062b78e5347e6dc0a621ddb3fb96df39733326c634660cb9dbc933f3be4780dc676625245e107848c3e55ca8edd50aee7bbd658f12847cdda1ec552b527",
+          "sha256": "8611ea8dbac1b85000090a19df3d1bdc9fa3170b7f9c17a978d5c2d51b0a4226",
+          "sha1": "196a0c424e5c524923d16fec3dafee9f33ec6574",
+          "md5": "bfa8a070177f23b9bdc7cc9c7fd4b0a2"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drivine4j-12.2.0-sources.jar",
+          "url": "drivine4j-12.2.0-sources.jar",
+          "size": 797180,
+          "sha512": "8c1da5110ea01d88803b8acf3dca40290f8c44e06a3d32d6213c70da4afef8af7212dd0cbdb922575f40ddc5e900a951c4d750564c4e91fb2c5b5fda84e70426",
+          "sha256": "698e0f6e43b09e980d5e86ab4cacb98c877978a891f12a5e36ab292a08087ce7",
+          "sha1": "1ff7f8b5e5b74ffd28288cd173f5c92d95be747a",
+          "md5": "ba57608a861e13d229efef20a4e56b4f"
+        }
+      ]
+    }
+  ]
+}
