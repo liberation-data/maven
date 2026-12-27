@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-yue2",
+    "version": "0.4.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-yue2-0.4.10.jar",
+          "url": "fornax-yue2-0.4.10.jar",
+          "size": 15889,
+          "sha512": "59e7a38df0ae67b57ce2d18f11432df1d4686df7d4428ffd5f4f87a05a5c1f9f7d782f7ab4c08113f6901725c86a787b2fbc3f6a5bbb8a0710b8649e766b11ff",
+          "sha256": "57d248b9b5622985603a4c20624b270ba3ccce1742696b6c442498a2c69f26f7",
+          "sha1": "2b682d5efa26eb2d29364520974c897dedcc637c",
+          "md5": "493630c23c0a0911de94494b5bfe5642"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-yue2-0.4.10.jar",
+          "url": "fornax-yue2-0.4.10.jar",
+          "size": 15889,
+          "sha512": "59e7a38df0ae67b57ce2d18f11432df1d4686df7d4428ffd5f4f87a05a5c1f9f7d782f7ab4c08113f6901725c86a787b2fbc3f6a5bbb8a0710b8649e766b11ff",
+          "sha256": "57d248b9b5622985603a4c20624b270ba3ccce1742696b6c442498a2c69f26f7",
+          "sha1": "2b682d5efa26eb2d29364520974c897dedcc637c",
+          "md5": "493630c23c0a0911de94494b5bfe5642"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-yue2-0.4.10-sources.jar",
+          "url": "fornax-yue2-0.4.10-sources.jar",
+          "size": 15087,
+          "sha512": "6411d0ecddab444ac638180295cff4698028bd8eb9004611846ca28b8cfc8d6b091536562a0455edb0e432639536958dabfb9be0fe807d0a7f6f8be7b7dc2e8a",
+          "sha256": "09d68e7fc99b926ec6a2e6240f94acc8fa164e7f7ea926d07206ea9991c1c58c",
+          "sha1": "ac4643c619e52b61805671f97d192fbd105c74b4",
+          "md5": "e29b46d2983c46bfbd89eda59d632c33"
+        }
+      ]
+    }
+  ]
+}
