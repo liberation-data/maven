@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-natives-macos-aarch64-metal",
+    "version": "0.4.11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-macos-aarch64-metal-0.4.11.jar",
+          "url": "fornax-natives-macos-aarch64-metal-0.4.11.jar",
+          "size": 17232491,
+          "sha512": "18d5be71eae8872685b4ecd866768db228f4d7b01a6a7dc1f5d842c5a72dc20211c12c617090d80af03057bab0cf6aa53d362e221570cf55b82efbb6199cf924",
+          "sha256": "2be50245803f81b0f2c7c5f883ad1bf66072a873fad82f61aa8c94bba27de3ef",
+          "sha1": "3907fe25d184f57be805f48230037fcbab7d9fa4",
+          "md5": "b80a6d7f175ef1c0b7cfbdf16d8b551a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-macos-aarch64-metal-0.4.11.jar",
+          "url": "fornax-natives-macos-aarch64-metal-0.4.11.jar",
+          "size": 17232491,
+          "sha512": "18d5be71eae8872685b4ecd866768db228f4d7b01a6a7dc1f5d842c5a72dc20211c12c617090d80af03057bab0cf6aa53d362e221570cf55b82efbb6199cf924",
+          "sha256": "2be50245803f81b0f2c7c5f883ad1bf66072a873fad82f61aa8c94bba27de3ef",
+          "sha1": "3907fe25d184f57be805f48230037fcbab7d9fa4",
+          "md5": "b80a6d7f175ef1c0b7cfbdf16d8b551a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-acestep",
+    "version": "0.4.11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.11"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-acestep-0.4.11.jar",
+          "url": "fornax-acestep-0.4.11.jar",
+          "size": 21516,
+          "sha512": "2b012ad25e97d5edb96c43180990314c244885ca25211bd9308ddee884c215ee0e9ccc78e0f1f3dc8b0fb52e54542eeedeb04c4db77f7665df7a5253bd2c7203",
+          "sha256": "3f0da5fbf0e472459cbc5689279d74a1e064a08b0a3c8760e46dbf4febb474b7",
+          "sha1": "d2709e6d714471bbc4f749b5d5d40b3226f8e1b2",
+          "md5": "2b35aea49d762c46854f08c1edec93f4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.11"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-acestep-0.4.11.jar",
+          "url": "fornax-acestep-0.4.11.jar",
+          "size": 21516,
+          "sha512": "2b012ad25e97d5edb96c43180990314c244885ca25211bd9308ddee884c215ee0e9ccc78e0f1f3dc8b0fb52e54542eeedeb04c4db77f7665df7a5253bd2c7203",
+          "sha256": "3f0da5fbf0e472459cbc5689279d74a1e064a08b0a3c8760e46dbf4febb474b7",
+          "sha1": "d2709e6d714471bbc4f749b5d5d40b3226f8e1b2",
+          "md5": "2b35aea49d762c46854f08c1edec93f4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-acestep-0.4.11-sources.jar",
+          "url": "fornax-acestep-0.4.11-sources.jar",
+          "size": 20165,
+          "sha512": "1240b3459abf9deebe10722da4f99e527fb552c56eda41b77d95fb31de978e3f6762f06693247969a47a4a0b075ffe296802fe59b9f1f815b3bf156252e3d279",
+          "sha256": "771781b40e779de179131594c569b06cbfb23b1e34ce8b3b672bef4b1d53c937",
+          "sha1": "dc6c201872d2d59d3006a7ca813fdfd29b06a3c8",
+          "md5": "af9112aa4bef67b19d2de713857b0183"
+        }
+      ]
+    }
+  ]
+}
