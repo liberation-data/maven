@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-natives-macos-aarch64-metal",
+    "version": "0.4.12",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-macos-aarch64-metal-0.4.12.jar",
+          "url": "fornax-natives-macos-aarch64-metal-0.4.12.jar",
+          "size": 17230231,
+          "sha512": "35168a172d20a9e79ee336f8ff607828c1b2ec38e3745f3bd8112071f7dbb84bb0d4b3e716f618ed12f6378784582507190652498f5d5de72b56ea725ae21e1d",
+          "sha256": "5da4f8ab318d6a94342956f7d4cdbae576cbedd2964e5e0bd07795023a8714bc",
+          "sha1": "617cb0e57d6854a0f65086c7702b0b55f9eb0e82",
+          "md5": "804bc9d10b5a1b02d26dd6e09414ecd4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-macos-aarch64-metal-0.4.12.jar",
+          "url": "fornax-natives-macos-aarch64-metal-0.4.12.jar",
+          "size": 17230231,
+          "sha512": "35168a172d20a9e79ee336f8ff607828c1b2ec38e3745f3bd8112071f7dbb84bb0d4b3e716f618ed12f6378784582507190652498f5d5de72b56ea725ae21e1d",
+          "sha256": "5da4f8ab318d6a94342956f7d4cdbae576cbedd2964e5e0bd07795023a8714bc",
+          "sha1": "617cb0e57d6854a0f65086c7702b0b55f9eb0e82",
+          "md5": "804bc9d10b5a1b02d26dd6e09414ecd4"
+        }
+      ]
+    }
+  ]
+}

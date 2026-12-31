@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-natives-linux-x86_64-vulkan",
+    "version": "0.4.12",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-linux-x86_64-vulkan-0.4.12.jar",
+          "url": "fornax-natives-linux-x86_64-vulkan-0.4.12.jar",
+          "size": 33462659,
+          "sha512": "4c1bc2a2be17c44b9f9ad8f099938ab7152c7f20c18dd0308af0e82a1f4a1d09a8947108a613e332383b19e436da0bc81907f7eaf9c44be6bf4c7dd03309f93a",
+          "sha256": "f4112814df6515d642c6fa59c7ec21f966b0fc27fcd70dbaa7e3c13cd4cd931e",
+          "sha1": "28cbe169d90d57e52708ee0576fde862ee8cc7bc",
+          "md5": "832c72a9e2f74ed1a117a114354ab838"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-natives-linux-x86_64-vulkan-0.4.12.jar",
+          "url": "fornax-natives-linux-x86_64-vulkan-0.4.12.jar",
+          "size": 33462659,
+          "sha512": "4c1bc2a2be17c44b9f9ad8f099938ab7152c7f20c18dd0308af0e82a1f4a1d09a8947108a613e332383b19e436da0bc81907f7eaf9c44be6bf4c7dd03309f93a",
+          "sha256": "f4112814df6515d642c6fa59c7ec21f966b0fc27fcd70dbaa7e3c13cd4cd931e",
+          "sha1": "28cbe169d90d57e52708ee0576fde862ee8cc7bc",
+          "md5": "832c72a9e2f74ed1a117a114354ab838"
+        }
+      ]
+    }
+  ]
+}
