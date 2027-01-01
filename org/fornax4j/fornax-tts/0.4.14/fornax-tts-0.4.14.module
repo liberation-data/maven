@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-tts",
+    "version": "0.4.14",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-tts-0.4.14.jar",
+          "url": "fornax-tts-0.4.14.jar",
+          "size": 31944,
+          "sha512": "929e6f66cfc53404d69d4799351cb0b474250a0f70524a70fce4527bab8bcb197a654d4e71b2590ecc5b245c16d99995f5d1c239727084ceb6acff66739766d0",
+          "sha256": "28fc15b00ad8c7e3bf083592af6c4f1c3200b49b0bfd18c8e5508145d0c9be9b",
+          "sha1": "f001ee4044dcefb4d6a73b307b424efc723571d8",
+          "md5": "d90ba104b0dde7a214e9b640e13f1f7f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-tts-0.4.14.jar",
+          "url": "fornax-tts-0.4.14.jar",
+          "size": 31944,
+          "sha512": "929e6f66cfc53404d69d4799351cb0b474250a0f70524a70fce4527bab8bcb197a654d4e71b2590ecc5b245c16d99995f5d1c239727084ceb6acff66739766d0",
+          "sha256": "28fc15b00ad8c7e3bf083592af6c4f1c3200b49b0bfd18c8e5508145d0c9be9b",
+          "sha1": "f001ee4044dcefb4d6a73b307b424efc723571d8",
+          "md5": "d90ba104b0dde7a214e9b640e13f1f7f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-tts-0.4.14-sources.jar",
+          "url": "fornax-tts-0.4.14-sources.jar",
+          "size": 20411,
+          "sha512": "5d69c264399d0eaa382c5cb50ba16fc16d193c517ed6bf072d6bbfe4775c913b1e5f3799481b5e03cf2462c2095e7a2f0c6a11181c8a14c957c18aae6ad3c921",
+          "sha256": "c6454236abf912dcc17b069769e4542b239cc44276e098c6d2f4c57f96a0ea62",
+          "sha1": "6f56e63cd5e740911fce227af30c724ebf7d82d7",
+          "md5": "da041cc839734975b7f20b26721dcf51"
+        }
+      ]
+    }
+  ]
+}

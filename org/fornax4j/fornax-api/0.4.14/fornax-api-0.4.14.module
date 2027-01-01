@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-api",
+    "version": "0.4.14",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-api-0.4.14.jar",
+          "url": "fornax-api-0.4.14.jar",
+          "size": 496398,
+          "sha512": "47635f9d4dfea5b431fd4f3c4339d313597be6279b4c1070e0229b4992ca0a7f3e3926fbc8b5b2d7c1227ac5d2678ffb37ed9a0848a6ce9f09c1716c1fbbb7c8",
+          "sha256": "e19376390967540953cf0644f7882fce6c9b35f8e5ffc7a89318c84810b2110b",
+          "sha1": "f5f3ef1676e55d5157840a8383ada4ef410e9a1f",
+          "md5": "66dd5b62045f57e7d130db150d261369"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-api-0.4.14.jar",
+          "url": "fornax-api-0.4.14.jar",
+          "size": 496398,
+          "sha512": "47635f9d4dfea5b431fd4f3c4339d313597be6279b4c1070e0229b4992ca0a7f3e3926fbc8b5b2d7c1227ac5d2678ffb37ed9a0848a6ce9f09c1716c1fbbb7c8",
+          "sha256": "e19376390967540953cf0644f7882fce6c9b35f8e5ffc7a89318c84810b2110b",
+          "sha1": "f5f3ef1676e55d5157840a8383ada4ef410e9a1f",
+          "md5": "66dd5b62045f57e7d130db150d261369"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-api-0.4.14-sources.jar",
+          "url": "fornax-api-0.4.14-sources.jar",
+          "size": 372927,
+          "sha512": "cc58163c00030bf578285803174638143775cac18fbe17c1c11b0f52e4e10502eaff32a7c9fc7482a064625fef75d130352f2dd2529e1e0ee2bde423ff63fd10",
+          "sha256": "34e2f9e7402a564b4d26d03f0404c1151997966e9ab89ec24b387ea5052bd74a",
+          "sha1": "d2f2afbd70c54a87f6ce9c88120286a6c392fae7",
+          "md5": "951909386ad0d8744ba957917c5c7f7b"
+        }
+      ]
+    }
+  ]
+}

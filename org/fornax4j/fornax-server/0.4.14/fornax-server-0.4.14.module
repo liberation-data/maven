@@ -1,0 +1,304 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-server",
+    "version": "0.4.14",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-llama",
+          "version": {
+            "requires": "0.4.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-server-0.4.14.jar",
+          "url": "fornax-server-0.4.14.jar",
+          "size": 366276,
+          "sha512": "107368d927b80ed8b42002f34de253dc73b8236e38a2a890880296817e7827e9d39ab0539a05e98f41e24fc413af2ae8d77eb9f58d7a81e988474c2086831de6",
+          "sha256": "f1667bfab14e36aaed16329d168af6050873481359c9a04ae71c2c7479178645",
+          "sha1": "0cf53306370fd12798c97ef782f5f6ad68724c9e",
+          "md5": "aeed1923fee3f73d1032175de6557ccc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-jitllm",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-sd",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-tts",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-whisper",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-demucs",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-acestep",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-yue2",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-onnx",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-av",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-core",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-llama",
+          "version": {
+            "requires": "0.4.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-server-0.4.14.jar",
+          "url": "fornax-server-0.4.14.jar",
+          "size": 366276,
+          "sha512": "107368d927b80ed8b42002f34de253dc73b8236e38a2a890880296817e7827e9d39ab0539a05e98f41e24fc413af2ae8d77eb9f58d7a81e988474c2086831de6",
+          "sha256": "f1667bfab14e36aaed16329d168af6050873481359c9a04ae71c2c7479178645",
+          "sha1": "0cf53306370fd12798c97ef782f5f6ad68724c9e",
+          "md5": "aeed1923fee3f73d1032175de6557ccc"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-server-0.4.14-sources.jar",
+          "url": "fornax-server-0.4.14-sources.jar",
+          "size": 247210,
+          "sha512": "c25397d4a0c1147d887ae549140665143dab6a00e504d6d5ac26694ca9f54749e52220ae60a8c0171301c1f668f8c70d66ce6dd5bd5f9802f6acf967a008ddbe",
+          "sha256": "32df815d9f1ffb76f1945627b8877905fea44c372ac6139968c5d56d7bf3e5ed",
+          "sha1": "a0704b96571d3437e5a58ac3546c9090b88ffb3a",
+          "md5": "b3648973b6c67fbe9aceca1b691e2315"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-server",
+          "version": {
+            "requires": "0.4.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-server-0.4.14-test-fixtures.jar",
+          "url": "fornax-server-0.4.14-test-fixtures.jar",
+          "size": 29346,
+          "sha512": "d44158122cf808de6bf57d817a7be19cdfc59a4bb3ac77331e62c307e52a15929c0a30d96a8bc931ae006c1e6c6102de00197991da566ce321f9ca1a1e364320",
+          "sha256": "ade05d7e1b00daa1dd9b18942331ceccd3b70dcb71fd0f0a5e7b5fa03e35635b",
+          "sha1": "1864341bf1b29830fea0a92bf8633a555142e0fa",
+          "md5": "df96cdcc5d3f3c9c7746d17e82e24c9c"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.fornax4j",
+          "name": "fornax-server-test-fixtures",
+          "version": "0.4.14"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-whisper",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-demucs",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-sd",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-onnx",
+          "version": {
+            "requires": "0.4.14"
+          }
+        },
+        {
+          "group": "org.fornax4j",
+          "module": "fornax-server",
+          "version": {
+            "requires": "0.4.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fornax-server-0.4.14-test-fixtures.jar",
+          "url": "fornax-server-0.4.14-test-fixtures.jar",
+          "size": 29346,
+          "sha512": "d44158122cf808de6bf57d817a7be19cdfc59a4bb3ac77331e62c307e52a15929c0a30d96a8bc931ae006c1e6c6102de00197991da566ce321f9ca1a1e364320",
+          "sha256": "ade05d7e1b00daa1dd9b18942331ceccd3b70dcb71fd0f0a5e7b5fa03e35635b",
+          "sha1": "1864341bf1b29830fea0a92bf8633a555142e0fa",
+          "md5": "df96cdcc5d3f3c9c7746d17e82e24c9c"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.fornax4j",
+          "name": "fornax-server-test-fixtures",
+          "version": "0.4.14"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-server-0.4.14-test-fixtures-sources.jar",
+          "url": "fornax-server-0.4.14-test-fixtures-sources.jar",
+          "size": 17857,
+          "sha512": "7b82281ab179299cf1397b35a42c0b030912a9a77616aa928dfae4e928d6f9c1e249e6a08ebfc5d75ae224a6f32cb5bc4ca21d76173c8eebeb46d23c47ef2aad",
+          "sha256": "170b1c4b5c16f1a80b0e7ba0d6d9df7812c3d0fa804905d41fb6435273d58c11",
+          "sha1": "22157dc6de3e8ef2a9a3e97f3d122f67c6fdbb36",
+          "md5": "2a6a6377732f3428916bdd5b8d5068cb"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.fornax4j",
+          "name": "fornax-server-test-fixtures",
+          "version": "0.4.14"
+        }
+      ]
+    }
+  ]
+}

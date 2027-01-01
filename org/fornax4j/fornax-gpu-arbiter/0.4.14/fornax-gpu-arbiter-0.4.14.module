@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.fornax4j",
+    "module": "fornax-gpu-arbiter",
+    "version": "0.4.14",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fornax-gpu-arbiter-0.4.14.jar",
+          "url": "fornax-gpu-arbiter-0.4.14.jar",
+          "size": 30744,
+          "sha512": "3c101f7b941d038679ac1f0e47ba71a94c0e3afa8d79b1ff674d0b22df8b0263205b3109efd2a30c72430a4045968e94d39871d3aafb4eb3790c9b46cea78096",
+          "sha256": "7b827689233d30841bf35435fea5ebe4cd3ce4b23213d90e6ecddcb6e31f6bec",
+          "sha1": "57ccacb41d0a3bc3f93e556daaf52055157297be",
+          "md5": "840fba41a02613a59349d0095a238290"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-gpu-arbiter-0.4.14.jar",
+          "url": "fornax-gpu-arbiter-0.4.14.jar",
+          "size": 30744,
+          "sha512": "3c101f7b941d038679ac1f0e47ba71a94c0e3afa8d79b1ff674d0b22df8b0263205b3109efd2a30c72430a4045968e94d39871d3aafb4eb3790c9b46cea78096",
+          "sha256": "7b827689233d30841bf35435fea5ebe4cd3ce4b23213d90e6ecddcb6e31f6bec",
+          "sha1": "57ccacb41d0a3bc3f93e556daaf52055157297be",
+          "md5": "840fba41a02613a59349d0095a238290"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fornax-gpu-arbiter-0.4.14-sources.jar",
+          "url": "fornax-gpu-arbiter-0.4.14-sources.jar",
+          "size": 29282,
+          "sha512": "320a1031d7f56a2a55b1361780df86c40479092aadb963c18325bd92c6c2d6d66d5dbc118669c216c01434a0f612cfbb68bad5e741daec9121d0061b818acb83",
+          "sha256": "e157b90575c48e2378ed618af34d61d9932fb4d9bda9ceeb4bedc0562cb9b2b1",
+          "sha1": "9618dec6eaee8d2e20aaa0e61af301d5cc6c36f3",
+          "md5": "187dbf717239aceea86ee5ae9b4a1428"
+        }
+      ]
+    }
+  ]
+}
