@@ -1,0 +1,354 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.drivine",
+    "module": "drivine-cypher-compiler",
+    "version": "0.72.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "com.ionspin.kotlin",
+          "module": "bignum",
+          "version": {
+            "requires": "0.3.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "com.strumenta",
+          "module": "antlr-kotlin-runtime",
+          "version": {
+            "requires": "1.0.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drivine-cypher-compiler-metadata-0.72.0.jar",
+          "url": "drivine-cypher-compiler-0.72.0.jar",
+          "size": 354449,
+          "sha512": "bc975877323554ae23617feaeb3c252a3c661f6fed3480e4f3aae029272f9be61c2977893ddcc227de7eb58f31ece88b575a9c4775d328016626de2c1a89698c",
+          "sha256": "973c377d1c47134a9454996aa7b6fd0b7aa83ddec478a3d5a3aa636f4ddf2c35",
+          "sha1": "b80827f1a7afe518368c7d95afafa8c18aa13c39",
+          "md5": "09637424e9e299ed8b203f05f5923885"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "drivine-cypher-compiler-kotlin-0.72.0-sources.jar",
+          "url": "drivine-cypher-compiler-0.72.0-sources.jar",
+          "size": 1455358,
+          "sha512": "832971834d5615375548620a54d1a5b19130e8d1bd3d4d0d2dc5c5d4e1e16881d963df87833b122674874394d984c6643848352d564f6335a232cc3a5889099a",
+          "sha256": "0399cd3b660f1283bf9de28e5a59240d943db5a4ec57f07f602f04aee7918a0b",
+          "sha1": "a6df948fce427ec3533bce0b6566181f5656df15",
+          "md5": "426c17ba14fbb1a7b1b98736a00f900d"
+        }
+      ]
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-jvm/0.72.0/drivine-cypher-compiler-jvm-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-jvm",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-jvm/0.72.0/drivine-cypher-compiler-jvm-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-jvm",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-jvm/0.72.0/drivine-cypher-compiler-jvm-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-jvm",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-linuxarm64/0.72.0/drivine-cypher-compiler-linuxarm64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-linuxarm64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-linuxarm64/0.72.0/drivine-cypher-compiler-linuxarm64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-linuxarm64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-linuxx64/0.72.0/drivine-cypher-compiler-linuxx64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-linuxx64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-linuxx64/0.72.0/drivine-cypher-compiler-linuxx64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-linuxx64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-macosarm64/0.72.0/drivine-cypher-compiler-macosarm64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-macosarm64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-macosarm64/0.72.0/drivine-cypher-compiler-macosarm64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-macosarm64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-macosarm64/0.72.0/drivine-cypher-compiler-macosarm64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-macosarm64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-mingwx64/0.72.0/drivine-cypher-compiler-mingwx64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-mingwx64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-mingwx64/0.72.0/drivine-cypher-compiler-mingwx64-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-mingwx64",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-wasm-js/0.72.0/drivine-cypher-compiler-wasm-js-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-wasm-js",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-wasm-js/0.72.0/drivine-cypher-compiler-wasm-js-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-wasm-js",
+        "version": "0.72.0"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../drivine-cypher-compiler-wasm-js/0.72.0/drivine-cypher-compiler-wasm-js-0.72.0.module",
+        "group": "org.drivine",
+        "module": "drivine-cypher-compiler-wasm-js",
+        "version": "0.72.0"
+      }
+    }
+  ]
+}
